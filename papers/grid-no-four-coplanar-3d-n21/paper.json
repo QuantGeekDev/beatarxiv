@@ -16,15 +16,15 @@
   "category": "math.CO",
   "status": "beaten",
   "difficulty": "accessible",
-  "summary": "Place at least 49 points in the 21 × 21 × 21 integer cube with no four coplanar.",
+  "summary": "Place at least 51 points in the 21 × 21 × 21 integer cube with no four coplanar.",
   "bound": {
     "metric_name": "Points with no coplanar quadruple in a 21 × 21 × 21 cube",
     "direction": "maximize",
     "paper_baseline": 47,
-    "best_verified": 48,
-    "next_target": 49,
+    "best_verified": 50,
+    "next_target": 51,
     "baseline_label": "Aleksei Kudriashov, Section 4 and the tagged original construction data",
-    "target_description": "Place at least 49 points in the 21 × 21 × 21 integer cube with no four coplanar.",
+    "target_description": "Place at least 51 points in the 21 × 21 × 21 integer cube with no four coplanar.",
     "opposite_bound": 63,
     "opposite_bound_label": "At most three points in each of the 21 planes x = constant"
   },
@@ -69,7 +69,17 @@
       "url": "https://github.com/iwasborninbali/oeis-A280537/blob/oeis-approved-2026-11-14/witnesses/A280537_no4coplanar_cube.txt"
     }
   ],
-  "verified_improvements": [],
+  "verified_improvements": [
+    {
+      "contributor": "QuantGeekDev",
+      "handle": "QuantGeekDev",
+      "model": "AI-assisted CUDA tabu search, 3-fold rotational symmetry",
+      "date": "2026-12-29",
+      "metric_value": 50,
+      "summary": "50 points in the 21 × 21 × 21 cube with no four coplanar (+2 over sharpbound's 48, +3 over arXiv:2609.25133v1). Found with a tabu search using the symmetry (x,y,z) → (y,z,x). AI was used as part of the process.",
+      "artifact": "submissions/quantgeekdev_2026_n21_50.json"
+    }
+  ],
   "literature_records": [
     {
       "author": "sharpbound",

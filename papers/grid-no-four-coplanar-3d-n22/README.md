@@ -1,6 +1,6 @@
 # Points with no coplanar quadruple in a 22 × 22 × 22 cube
 
-Place at least 51 points in the 22 × 22 × 22 integer cube with no four coplanar.
+Place at least 52 points in the 22 × 22 × 22 integer cube with no four coplanar.
 
 Every four distinct points must have nonzero signed tetrahedron volume, tested by an integer determinant. The coordinate bounds are inclusive; cyclic coordinate symmetry is not required.
 
@@ -20,3 +20,7 @@ The baseline is a construction, not an optimality claim. Any valid integer point
 ## Published result
 
 `submissions/sharpbound_50.json` holds **50** points. sharpbound made it public on 17 December 2026 in [#105](https://github.com/beatarxiv/beatarxiv/pull/105) and then in [sharpbound/math](https://github.com/sharpbound/math/blob/55e1d70b59980bb9ebcd8f6eda4f9cad16c4f79c/witnesses/grid3d_no4coplanar_n22_50.json). The file is an unmodified copy, licensed by sharpbound under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([notice](https://github.com/sharpbound/math/blob/55e1d70b59980bb9ebcd8f6eda4f9cad16c4f79c/LICENSE)).
+
+## Improvement
+
+`submissions/quantgeekdev_2026_n22_51.json` holds **51** points (29 December 2026). It was found with a tabu search over sets that the symmetry (x,y,z) → (y,z,x) maps to themselves. AI was used as part of the process. It is a construction, not an optimality claim.
